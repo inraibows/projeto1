@@ -1,0 +1,21 @@
+body { margin: 0;}
+.box {height:100px;
+  display:flex;
+  justify-content:center; /* horizontal */
+  align-items:center;     /* vertical */}
+   
+  .container {
+    background-color:red;
+    display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 500px
+    
+
+  }
+  .tx { text-align: center;}
+  .centerimage {display: block;
+    margin: auto;
+    
+    
+  }
